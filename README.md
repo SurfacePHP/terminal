@@ -5,6 +5,10 @@
 <p align="center"><strong>Display terminal output and handle keyboard input in a native view.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/terminal"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/terminal?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Terminal.php">PHP API</a> ·
