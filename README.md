@@ -1,15 +1,38 @@
-# SurfacePHP Terminal
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Terminal" width="100%"></a>
+</p>
 
-Native terminal emulator view. Install `surfacephp/terminal` from a private Composer repository
-and rebuild your native app. The package selects the NSH `terminal`
-feature through Composer metadata. It requires a feature-aware SurfacePHP SDK.
+<p align="center"><strong>Display terminal output and handle keyboard input in a native view.</strong></p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="src/Terminal.php">PHP API</a> ·
+  <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
+  <a href="LICENSE">MIT</a>
+</p>
+
+## Installation
+
+```sh
+composer require surfacephp/terminal
+```
+
+Rebuild with a SurfacePHP SDK that supports `terminal`.
+
+## Usage
+
+Add this view to your component tree. It does not start a shell.
 
 ```php
 use Surface\Terminal\Terminal;
 
-Terminal::view('console');
+$console = Terminal::view('console');
 ```
+
+<details>
+<summary>API notes and limitations</summary>
 
 Write output with Terminal::write after mounting. Connect onData to your own input handler. This view does not spawn a shell.
 
-Use the returned node in your SurfacePHP component tree.
+</details>
