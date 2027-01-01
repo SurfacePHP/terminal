@@ -19,6 +19,8 @@
 
 ## Installation
 
+With the offline SDK, run `surface plugin add terminal` in the project. With Composer:
+
 ```sh
 composer require surfacephp/terminal
 ```
@@ -41,6 +43,18 @@ $console = Terminal::view('console');
 Write output with Terminal::write after mounting. Connect onData to your own input handler. This view does not spawn a shell.
 
 </details>
+
+## Platforms and migration
+
+Use a native host built with `terminal` on Linux, Android, Windows, macOS
+or iOS. In 1.0.0 keep the same view ID and wait for the view to mount.
+The `onResize` payload reports `cols` and `rows`. `onData` supplies the
+input string in `data`. Echoing input is up to your application.
+`text()` includes blank rows and scrollback; `reset()` clears both.
+Ref callbacks take a result and an error. Stop writing after the view
+is removed and handle any pending error. The SDK's
+`tests/runtime/android-features/app.php` shows keyboard focus, input and
+an output reset without starting a process.
 
 ## Sponsors
 
